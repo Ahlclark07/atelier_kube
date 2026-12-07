@@ -66,3 +66,7 @@
 ---
 
 **Score `./scripts/check.sh` :** **18 / 18**
+
+### Capture d'écran
+
+![Capture d'écran](Capture%20d%27%C3%A9cran%202026-12-07%20143536.png)
